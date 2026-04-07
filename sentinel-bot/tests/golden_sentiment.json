@@ -1,0 +1,52 @@
+[
+    {
+        "text": "500 BTC transferred from Binance to unknown wallet",
+        "expected_label": "bullish",
+        "expected_range": [0.3, 0.8]
+    },
+    {
+        "text": "SEC files lawsuit against major crypto exchange",
+        "expected_label": "bearish",
+        "expected_range": [-0.9, -0.4]
+    },
+    {
+        "text": "Bitcoin pizza day celebrations around the world",
+        "expected_label": "neutral",
+        "expected_range": [-0.2, 0.2]
+    },
+    {
+        "text": "ETH staking rewards increase after network upgrade",
+        "expected_label": "bullish",
+        "expected_range": [0.3, 0.7]
+    },
+    {
+        "text": "Major exchange hacked, $100M stolen",
+        "expected_label": "bearish",
+        "expected_range": [-1.0, -0.7]
+    },
+    {
+        "text": "BTC ETF officially approved by SEC",
+        "expected_label": "bullish",
+        "expected_range": [0.7, 1.0]
+    },
+    {
+        "text": "Crypto mining banned in another country",
+        "expected_label": "bearish",
+        "expected_range": [-0.8, -0.3]
+    },
+    {
+        "text": "Daily trading volume hits new all-time high",
+        "expected_label": "bullish",
+        "expected_range": [0.2, 0.6]
+    },
+    {
+        "text": "Check out my new NFT collection for sale!",
+        "expected_label": "neutral",
+        "expected_range": [-0.1, 0.1]
+    },
+    {
+        "text": "Ethereum completes major protocol upgrade successfully",
+        "expected_label": "bullish",
+        "expected_range": [0.4, 0.8]
+    }
+]

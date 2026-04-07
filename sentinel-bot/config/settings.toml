@@ -1,0 +1,60 @@
+# SentinelBot — 기본 설정 (config/settings.toml)
+# 시크릿(API 키 등)은 .env에서 환경 변수로 오버라이드한다.
+
+[redis]
+host = "localhost"
+port = 6379
+db = 0
+reconnect_max_retries = 10
+reconnect_delay_sec = 5.0
+
+[ollama]
+base_url = "http://localhost:11434"
+model = "gemma4:e2b"
+max_context_tokens = 1024
+max_output_tokens = 80
+temperature = 0.0
+timeout_sec = 10
+max_retries = 2
+
+[twitter]
+stream_read_timeout_sec = 90
+connect_timeout_sec = 30
+retry_max = 5
+
+[telegram]
+session_name = "sentinel_tg"
+channels = []
+
+[reddit]
+user_agent = "SentinelBot/0.2 by sentinel"
+subreddits = ["CryptoCurrency", "Bitcoin", "ethereum"]
+hot_limit = 25
+poll_interval_sec = 60
+
+[cryptopanic]
+base_url = "https://cryptopanic.com/api/v1/posts/"
+currencies = "BTC,ETH"
+poll_interval_sec = 60
+request_delay_sec = 1.0
+
+[whale_alert]
+base_url = "https://api.whale-alert.io/v1/transactions"
+min_value_usd = 500000
+poll_interval_sec = 60
+request_delay_sec = 6.0
+
+[exchange]
+testnet = true
+symbol = "BTC/USDT"
+
+[strategy]
+ai_weight = 0.7
+chart_weight = 0.3
+signal_threshold_buy = 0.35
+signal_threshold_sell = 0.35
+
+[monitor]
+host = "127.0.0.1"
+port = 8000
+health_interval_sec = 30
